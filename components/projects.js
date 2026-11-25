@@ -1,6 +1,7 @@
 // Réalisations affichées dans la galerie.
 // Pour ajouter un projet : copier un bloc, changer les textes et l'image (dans /public/images).
-// visual : 'image' (par défaut), 'two' (deux photos), 'mail', 'palette', 'funnel'
+// visual : 'image' (par défaut) ou 'mail'
+// cats : à utiliser à la place de cat quand un projet appartient à plusieurs secteurs.
 
 export const categories = ['Tout', 'Food', 'Hôtellerie', 'Bien-être', 'Sport & outdoor'];
 
@@ -24,24 +25,23 @@ export const projects = [
     url: 'https://www.lafermedhacquedeau.be/',
   },
   {
-    title: 'Restaurant éphémère WeshFood',
+    title: 'Restaurant éphémère Wesh Food',
     cat: 'Hôtellerie',
     what: 'Recettes · Carte & menus · Fiches techniques · Photos',
     desc: "Six mois de restaurant éphémère à Bruxelles : création des recettes, mise en page de la carte et des menus, fiches techniques pour la cuisine et photos des plats.",
-    visual: 'two',
     img: '/images/restaurant-ephemere.jpg',
-    img2: '/images/cheffe.jpg',
-    alt2: 'Virginie Timmermans en tenue de cheffe, présentant une assiette',
   },
   {
     title: 'Retraites food, yoga & surf',
     cat: 'Hôtellerie',
+    cats: ['Hôtellerie', 'Sport & outdoor'],
     what: 'Organisation · Programme · Communication',
     desc: "Retraites à Fuerteventura et à Biarritz : conception du programme, communication, accueil et animation des ateliers. Plus de 80 participants accueillis.",
-    img: '/images/retraites.jpg',
+    img: '/images/retraite-surf.jpg',
+    pos: 'center 40%',
   },
   {
-    title: 'Collection d’ebooks WeshFood',
+    title: 'Collection d’ebooks Wesh Food',
     cat: 'Food',
     what: 'Mise en page · Print & digital',
     desc: "Guides illustrés de 40 pages : photos culinaires, fiches recettes, plannings et pages intercalaires dans une identité cohérente.",
@@ -79,11 +79,12 @@ export const projects = [
     url: 'https://www.firstsmileclinic.be/',
   },
   {
-    title: 'Je Clic Naturel',
+    title: 'Identité visuelle',
     cat: 'Food',
-    what: 'Positionnement · Identité visuelle',
-    desc: "Accompagnement de deux associées pour clarifier leur positionnement et créer une palette « tirée de l'assiette », expliquée couleur par couleur.",
-    visual: 'palette',
+    what: 'Positionnement · Logo · Palette · Charte graphique',
+    desc: "Clarifier qui l'on veut toucher et comment, puis créer une identité qui vous ressemble : logo, palette de couleurs, typographies et règles d'usage, expliquées pas à pas.",
+    img: '/images/identite-visuelle.jpg',
+    pos: 'center 40%',
   },
   {
     title: 'Création de contenu pour des marques',
@@ -96,31 +97,41 @@ export const projects = [
     linkLabel: 'Voir un exemple de vidéo',
   },
   {
-    title: 'Instagram WeshFood',
+    title: 'Montage photo & vidéo',
+    cat: 'Food',
+    what: 'Tournage · Montage · Reels',
+    desc: "Du tournage au montage final : vidéos de présentation, Reels et capsules pour faire vivre un lieu, un plat ou une expérience.",
+    img: '/images/montage-video.jpg',
+    pos: 'center 40%',
+  },
+  {
+    title: 'Instagram Wesh Food',
     cat: 'Food',
     what: 'Réseaux sociaux · Carrousels · Reels',
     desc: "Ligne éditoriale, carrousels, Reels et photos culinaires pour une communauté de plus de 10 000 abonnés, avec un ton reconnaissable et une identité visuelle cohérente.",
     img: '/images/instagram-weshfood.jpg',
-    pos: 'center top',
+    pos: 'center 50%',
     url: 'https://www.instagram.com/weshfood/',
     linkLabel: 'Voir le compte Instagram',
   },
   {
-    title: 'Parcours de réservation automatisé',
+    title: 'Tunnel de vente',
     cat: 'Food',
-    what: 'Tunnel de vente · Landing page · Emails automatiques',
+    what: 'Parcours de réservation automatisé · Landing page · Emails automatiques',
     desc: "Un tunnel de vente en 5 étapes, de la page d'accueil à la confirmation de rendez-vous, avec emails automatiques à chaque étape.",
-    visual: 'funnel',
+    img: '/images/tunnel-de-vente.jpg',
+    pos: 'center 45%',
   },
   {
-    title: 'Plateforme en ligne WeshFood',
+    title: 'Plateforme en ligne Wesh Food',
     cat: 'Food',
     what: 'Espace membre · Programmes · Modules vidéo',
     desc: "Une plateforme de programmes en ligne : espace membre, parcours en 7 étapes et modules vidéo pour accompagner les participants en autonomie.",
-    img: '/images/plateforme-weshfood.jpg',
+    img: '/images/plateforme-module3.jpg',
+    pos: 'center 30%',
   },
   {
-    title: 'Newsletter WeshFood',
+    title: 'Newsletter Wesh Food',
     cat: 'Food',
     what: 'Rédaction · Email',
     desc: "Des sujets de fond traités avec humour et légèreté, pour une communauté de plus de 9 000 abonnés qui a envie d'ouvrir chaque email.",

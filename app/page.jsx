@@ -1,7 +1,5 @@
 import Gallery from '../components/Gallery';
 
-const clients = ['EXKi', 'Sodexo', 'Kenwood', "De'Longhi", 'Deliveroo', 'Brussels South Charleroi Airport', 'Ogilvy SocialLab', 'BeBurger'];
-
 const method = [
   { n: '01', t: "Je m'intègre", d: 'Je prends le temps de comprendre votre activité, votre univers et vos priorités. Je travaille avec vous et votre équipe, pas à côté.' },
   { n: '02', t: 'Je propose', d: "J'apporte des idées de contenus, de visuels et d'actions. Vous gardez la vision, je vous aide à choisir ce qui fera avancer les choses." },
@@ -9,9 +7,39 @@ const method = [
 ];
 
 const services = [
-  { t: 'Communication & contenus', items: ['Réseaux sociaux et calendrier éditorial', 'Rédaction et storytelling', 'Newsletters et emails', 'Campagnes et temps forts de la saison', 'Photos et vidéos'] },
-  { t: 'Création & design', items: ['Identité visuelle et déclinaisons', 'Brochures, cartes, flyers, menus', 'Ebooks, livrets et mise en page', 'Présentations et supports de vente', 'Coordination avec photographes et imprimeurs'] },
-  { t: 'Digital & web', items: ['Création et refonte de sites', 'Pages de réservation et landing pages', 'Emails automatiques et parcours client', 'Publicités Meta (Instagram, Facebook)', 'Mises à jour et formation pour rester autonome'] },
+  { t: 'Univers & positionnement', d: 'Définition de votre univers : clients idéaux, offres, prix, ton de voix.', b: 'Pour poser des bases solides et y voir clair.' },
+  { t: 'Identité visuelle', d: 'Logo, palette de couleurs, typographies, charte graphique, enseigne.', b: 'Pour une marque cohérente et immédiatement reconnaissable.' },
+  { t: 'Site web', d: 'Site vitrine, réservation en ligne, espace membre, plateforme de programmes.', b: 'Pour présenter vos offres avec impact et rassurer dès le premier regard.' },
+  { t: 'Tunnel de vente', d: "Landing pages, parcours de réservation et emails automatiques qui accompagnent vos clients à chaque étape.", b: 'Pour vendre et réserver même quand vous ne travaillez pas.' },
+  { t: 'Supports print & digitaux', d: 'Cartes de visite, flyers, brochures, menus, templates, fiches recettes, ebooks, livres.', b: 'Pour des outils beaux, pratiques et à votre image.' },
+  { t: 'Rédaction de contenus', d: 'Newsletters, articles, pages web, emails, storytelling.', b: 'Pour communiquer efficacement, sans y passer des heures.' },
+  { t: 'Plan de communication', d: 'Un plan simple et réaliste, avec des actions concrètes dans le bon ordre.', b: 'Pour savoir quoi faire, quand, et pourquoi.' },
+  { t: 'Réseaux sociaux', d: 'Planification éditoriale, création visuelle, rédaction, publication et publicités Meta.', b: 'Pour gagner en visibilité et créer une communauté engagée.' },
+  { t: 'Photos & vidéos', d: 'Retouche photo et montage vidéo.', b: 'Pour valoriser votre lieu et votre travail avec des images qui donnent envie.' },
+];
+
+// Témoignages : r: true = mis en avant en bleu (résultats concrets)
+const testimonials = [
+  { q: "Un superbe travail qui dépasse largement ce que j'espérais en termes de qualité ! Tout y est : l'esthétisme, la fluidité de l'information, la clarté, la qualité des informations. Je suis absolument ravie !", t: 'Site web' },
+  { q: "J'ai plus de messages WhatsApp de personnes qui ne m'avaient jamais écrit avant.", t: 'Visibilité', r: true },
+  { q: "On m'a demandé si j'avais pris quelqu'un pour gérer mon Insta, parce que mon post d'aujourd'hui était vraiment bien fait !", t: 'Réseaux sociaux' },
+  { q: "J'ai vraiment plein plein de retours très enthousiastes pour mon nouveau site. Merci encore pour ce travail incroyablement pro !", t: 'Site web' },
+  { q: 'Merci pour la qualité des newsletters et des premières campagnes que nous avons mises en place ensemble. Les résultats sont très bons !', t: 'Newsletters & campagnes', r: true },
+  { q: "Merci encore pour la séance d'hier. C'est trop chouette de collaborer et d'avancer ensemble sur mon projet : je ressens une réelle valeur ajoutée et un gros boost de motivation.", t: 'Accompagnement' },
+  { q: 'Je viens de faire la revue complète du site. Mille mercis pour votre formidable travail et votre coordination : la qualité dépasse largement mes espérances !', t: 'Site web' },
+  { q: 'Appel découverte converti avec le nouveau tarif. Merci encore Virginie !', t: 'Positionnement & tarifs', r: true },
+  { q: 'Les guides sont supers ! Le format, la présentation, tout est génial. Bravo !', t: 'Ebooks & guides' },
+  { q: "Tu fais un boulot magnifique. Le site s'affiche clairement sur mon téléphone et tous les boutons s'activent.", t: 'Site web' },
+  { q: '5 vendus, merci pour ton accompagnement ! Avec toi, on va tout déchirer.', t: "Lancement d'offre", r: true },
+  { q: 'Les retours du travail que nous avons effectué toi et moi sont dithyrambiques. Merci Virginie !', t: 'Collaboration' },
+  { q: 'Un immense merci pour ton aide précieuse avec les ventes en ligne sur Wix.', t: 'Boutique en ligne' },
+  { q: 'La vidéo est top, franchement ça donne trop bien ! Merci pour ton travail, ça me fait trop plaisir.', t: 'Vidéo' },
+  { q: 'Merci pour ta compréhension et surtout pour croire en mon projet, ça compte énormément pour moi.', t: 'Accompagnement' },
+  { q: 'Topissime, les plaquettes !', t: 'Print' },
+  { q: 'Bravo, bravo et BRAVO ! Le site est magnifique.', t: 'Site web' },
+  { q: 'Toujours chouette de bosser avec toi !', t: 'Collaboration' },
+  { q: "WoW, c'est archi propre !", t: 'Site web' },
+  { q: 'Tu es la boss.', t: 'Collaboration' },
 ];
 
 const timeline = [
@@ -23,7 +51,7 @@ const timeline = [
   },
   {
     date: "2017 · aujourd'hui",
-    t: 'Fondatrice de WeshFood',
+    t: 'Fondatrice de Wesh Food',
     d: 'Une marque construite de A à Z : plateforme en ligne, restaurant éphémère de 6 mois à Bruxelles, conférences (600+ participants) et ateliers en entreprise, retraites food, yoga et surf (80+ participants), livre auto-édité (1 000+ exemplaires), vente de vaisselle artisanale portugaise.',
     extra: [
       ['En chiffres', '1 000+ clients · 9K+ abonnés newsletter · 10K+ abonnés Instagram'],
@@ -51,10 +79,10 @@ export default function Home() {
         <nav className="nav wrap">
           <a href="#top" className="brand">Virginie Timmermans</a>
           <div className="nav-links">
-            <a href="#realisations">Réalisations</a>
             <a href="#services">Services</a>
+            <a href="#realisations">Réalisations</a>
             <a href="#parcours">Parcours</a>
-            <a href="#contact" className="btn btn-yellow btn-sm">Me contacter</a>
+            <a href="#contact" className="btn btn-blue btn-sm">Me contacter</a>
           </div>
         </nav>
       </header>
@@ -78,16 +106,8 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="band">
-          <div className="wrap band-inner">
-            <p className="band-title">Ils m'ont fait confiance</p>
-            <div className="band-names">
-              {clients.map((c) => <span key={c}>{c}</span>)}
-            </div>
-          </div>
-        </section>
-
-        <section className="wrap section">
+        <section className="white-band rounded-top">
+          <div className="wrap section">
           <div className="intro">
             <p className="kicker">Ma façon de travailler</p>
             <h2>Une seule personne, plusieurs casquettes.</h2>
@@ -95,12 +115,13 @@ export default function Home() {
           </div>
           <div className="grid3">
             {method.map((m) => (
-              <div className="box" key={m.n}>
+              <div className="box box-cream" key={m.n}>
                 <span className="num">{m.n}</span>
                 <h3>{m.t}</h3>
                 <p className="muted">{m.d}</p>
               </div>
             ))}
+          </div>
           </div>
         </section>
 
@@ -108,13 +129,16 @@ export default function Home() {
           <div className="wrap section">
             <div className="intro">
               <p className="kicker kicker-yellow">Ce que je fais</p>
-              <h2 className="on-dark">Trois domaines, un seul interlocuteur.</h2>
+              <h2 className="on-dark">Neuf savoir-faire, un seul interlocuteur.</h2>
+              <p className="on-dark-muted wide">Pour les restaurants, les hôtels et hébergements, le bien-être, le sport et l'outdoor. Vous choisissez ce dont vous avez besoin, ponctuellement ou au fil de la saison, sur place ou à distance : j'accompagne des clients aux quatre coins de l'Europe.</p>
             </div>
-            <div className="grid3">
-              {services.map((s) => (
+            <div className="grid3 grid-services">
+              {services.map((s, i) => (
                 <div className="box-dark" key={s.t}>
+                  <span className="svc-n">{String(i + 1).padStart(2, '0')}</span>
                   <h3>{s.t}</h3>
-                  <ul>{s.items.map((i) => <li key={i}>{i}</li>)}</ul>
+                  <p>{s.d}</p>
+                  <p className="svc-b">{s.b}</p>
                 </div>
               ))}
             </div>
@@ -124,23 +148,51 @@ export default function Home() {
         <section id="realisations" className="wrap section">
           <div className="intro">
             <p className="kicker">Réalisations</p>
-            <h2>Quelques projets choisis.</h2>
+            <h2>Quelques exemples de projets.</h2>
           </div>
           <Gallery />
           <p className="note">Les sites sont livrés avec une courte formation pour que chaque client reste autonome sur ses mises à jour (horaires, photos, textes). Certains ont donc évolué depuis leur livraison.</p>
         </section>
 
-        <section className="band">
+        <section id="temoignages" className="white-band rounded">
+          <div className="wrap section">
+            <div className="intro">
+              <p className="kicker">Témoignages</p>
+              <h2>Ce qu'en disent mes clients.</h2>
+              <p className="lead-sm">Des messages reçus après un site livré, une campagne lancée ou une séance de travail. Je les ai simplement retranscrits.</p>
+            </div>
+            <div className="featured">
+              <span className="featured-mark" aria-hidden="true">“</span>
+              <div className="featured-text">
+                <p className="featured-quote">Elle est méga créative, a mille idées à la seconde et une super chouette manière de transmettre ses idées, avec humour et de manière très claire et ludique. Elle est capable de gérer la comm et le marketing toute seule, dans tous ses aspects.</p>
+                <p className="muted">Hyper loyale et fiable, engagée, responsable, jusqu'au-boutiste, avec un méga sens du détail et toujours prête à faire l'extra mile. Toujours positive et orientée solutions, à l'écoute des avis différents des siens : une peace maker super agréable dans une équipe.</p>
+                <p className="bubble-tag">Recommandation</p>
+              </div>
+            </div>
+            <div className="bubbles">
+              {testimonials.map((b) => (
+                <figure className={b.r ? 'bubble bubble-blue' : 'bubble'} key={b.q}>
+                  <blockquote>« {b.q} »</blockquote>
+                  <figcaption className="bubble-tag">{b.t}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section>
           <div className="wrap section split">
             <div className="events-photos">
               <img className="ev-tall" src="/images/conference-salle.jpg" alt="Virginie Timmermans au micro devant une salle comble" loading="lazy" />
-              <img src="/images/atelier.jpg" alt="Virginie Timmermans présentant lors d'un atelier" loading="lazy" style={{ objectPosition: 'center 30%' }} />
-              <img src="/images/conference.jpg" alt="Virginie Timmermans animant une conférence dans une salle lumineuse" loading="lazy" style={{ objectPosition: '35% center' }} />
+              <img className="ev-small" src="/images/atelier.jpg" alt="Virginie Timmermans présentant lors d'un atelier" loading="lazy" style={{ objectPosition: 'center 30%' }} />
+              <img className="ev-small" src="/images/conference.jpg" alt="Virginie Timmermans animant une conférence dans une salle lumineuse" loading="lazy" style={{ objectPosition: '35% center' }} />
+              <img src="/images/cheffe.jpg" alt="Virginie Timmermans en tenue de cheffe au restaurant éphémère, présentant une assiette" loading="lazy" style={{ objectPosition: 'center 30%' }} />
+              <img src="/images/retraite-atelier.jpg" alt="Virginie Timmermans animant un atelier en extérieur lors d'une retraite" loading="lazy" style={{ objectPosition: '60% center' }} />
             </div>
             <div className="split-text">
               <p className="kicker">Événements &amp; expériences</p>
-              <h2>J'ai aussi été de l'autre côté du comptoir.</h2>
-              <p className="lead-sm">Restaurant éphémère, retraites, conférences, ateliers en entreprise : je sais ce que c'est d'accueillir du public, de remplir une salle et de faire vivre un lieu. Une expérience précieuse pour communiquer sur le vôtre.</p>
+              <h2>J'ai aussi été à votre place.</h2>
+              <p className="lead-sm">Restaurant éphémère, retraites, conférences, ateliers en entreprise : je sais ce que c'est d'accueillir du public, de remplir une salle et de faire vivre un lieu. Je connais vos défis de l'intérieur, et c'est ce qui rend ma communication juste.</p>
               <div className="stats">
                 <div><span className="stat">600+</span><span>participants à mes conférences</span></div>
                 <div><span className="stat">80+</span><span>participants à mes retraites food, yoga et surf</span></div>
@@ -151,11 +203,12 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="parcours" className="wrap section split split-top">
+        <section id="parcours" className="white-band">
+          <div className="wrap section split split-top">
           <div className="split-text grow">
             <p className="kicker">Parcours</p>
             <h2>15 ans entre communication, création et entrepreneuriat.</h2>
-            <p className="lead-sm">Diplômée en communication commerciale et publicité, j'ai commencé dans une grande chaîne de restauration, avant d'accompagner des marques food et des restaurateurs en agence. J'ai ensuite créé ma propre marque, WeshFood, que j'ai développée de A à Z : site, contenus, communauté, livre, événements. Aujourd'hui, avec Wesh Studio, je mets cette expérience au service d'autres entrepreneurs.</p>
+            <p className="lead-sm">Diplômée en communication commerciale et publicité, j'ai commencé dans une grande chaîne de restauration, avant d'accompagner des marques food et des restaurateurs en agence. J'ai ensuite créé ma propre marque, Wesh Food, que j'ai développée de A à Z : site, contenus, communauté, livre, événements. Aujourd'hui, avec Wesh Studio, je mets cette expérience au service d'autres entrepreneurs.</p>
             <ol className="timeline">
               {timeline.map((e) => (
                 <li key={e.t}>
@@ -173,7 +226,7 @@ export default function Home() {
           </div>
           <div className="side">
             <img className="side-photo" src="/images/au-travail.jpg" alt="Virginie Timmermans au travail, prenant des notes à côté de son ordinateur" loading="lazy" />
-            <div className="box facts">
+            <div className="box box-cream facts">
               <p className="fact-t">Formation</p>
               <p className="muted">Master en communication commerciale et publicité, IHECS Bruxelles · Formation culinaire intensive, PlantLab (Los Angeles) · Formation en profilage alimentaire</p>
               <p className="fact-t">Outils</p>
@@ -184,12 +237,16 @@ export default function Home() {
               <p className="muted">Ski, surf, course à pied, randonnée et bivouac. J'aime la montagne et l'océan autant que les belles tables.</p>
             </div>
           </div>
+          </div>
         </section>
 
         <section className="wrap coach-wrap">
           <div className="coach">
-            <p>Vous êtes coach food ou bien-être ? J'ai un accompagnement pensé spécialement pour vous.</p>
-            <a href="https://www.weshfood.com/accompagnement-marketing" className="btn btn-ink" target="_blank" rel="noopener noreferrer">Découvrir l'accompagnement</a>
+            <div className="coach-text">
+              <p className="coach-title">Vous êtes coach food ou bien-être ?</p>
+              <p className="muted">J'ai un accompagnement pensé spécialement pour vous.</p>
+            </div>
+            <a href="https://www.weshfood.com/accompagnement-marketing" className="btn btn-outline" target="_blank" rel="noopener noreferrer">Découvrir l'accompagnement</a>
           </div>
         </section>
 
@@ -198,10 +255,10 @@ export default function Home() {
             <div className="split-text grow">
               <p className="kicker kicker-yellow">Contact</p>
               <h2 className="on-dark big">Discutons de votre projet.</h2>
-              <p className="on-dark-muted">Mission ponctuelle ou collaboration régulière, sur place ou à distance, en français ou en anglais. Écrivez-moi, et prenons le temps d'en parler lors d'un appel ou autour d'un café.</p>
+              <p className="on-dark-muted">Mission ponctuelle ou collaboration régulière, sur place ou à distance, en français ou en anglais. J'accompagne des clients aux quatre coins de l'Europe. Écrivez-moi, et prenons le temps d'en parler lors d'un appel ou autour d'un café.</p>
               <p className="places">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></svg>
-                Biarritz · Bruxelles · Verbier
+                Biarritz · Bruxelles · Verbier · et partout en Europe, à distance
               </p>
               <div className="btns">
                 <a href="mailto:virginie.timmermans@gmail.com" className="btn btn-yellow">virginie.timmermans@gmail.com</a>
@@ -215,7 +272,7 @@ export default function Home() {
             </div>
           </div>
           <footer className="footer">
-            <p className="wrap">Ce site a été conçu, rédigé et développé par Virginie Timmermans · Wesh Studio</p>
+            <p className="wrap">Ce site a été conçu, rédigé et développé par Virginie Timmermans</p>
           </footer>
         </section>
       </main>
