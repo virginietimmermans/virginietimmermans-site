@@ -15,7 +15,7 @@ function Visual({ p }) {
             <span className="mail-from">Wesh Food</span>
             <span className="mail-tag">Newsletter</span>
           </div>
-          <p className="mail-subject">🥛 Lait cru : le come-back le plus stylé depuis les Spice Girls</p>
+          <p className="mail-subject">🥛 Lait cru : le come-back le plus stylé depuis les Spice Girls</p>
           <p className="mail-pre">Un sujet sérieux, un ton qui donne envie d'ouvrir…</p>
         </div>
       </div>
