@@ -131,14 +131,6 @@ export const projects = [
     linkLabel: 'Voir le Reel',
   },
   {
-    title: 'Montage photo & vidéo',
-    cat: 'Food',
-    what: 'Retouche photo · Montage vidéo · Reels',
-    desc: "Du montage final à la retouche : vidéos de présentation, Reels et capsules pour faire vivre un lieu, un plat ou une expérience.",
-    img: '/images/montage-video.jpg',
-    pos: 'center 40%',
-  },
-  {
     title: 'Instagram Wesh Food',
     cat: 'Food',
     what: 'Réseaux sociaux · Carrousels · Reels',
@@ -156,7 +148,7 @@ export const projects = [
     img: '/images/tunnel-de-vente.jpg',
     pos: 'center 45%',
     url: 'https://www.weshfood.com/webinaire-gratuit-coach-food',
-    linkLabel: 'Voir le tunnel',
+    linkLabel: "Voir l'entrée du tunnel",
   },
   {
     title: 'Plateforme en ligne Wesh Food',
@@ -173,7 +165,7 @@ export const projects = [
     desc: "Des sujets de fond traités avec humour et légèreté, pour donner envie à une communauté de plus de 10 000 contacts d'ouvrir chaque email.",
     visual: 'mail',
     url: 'https://www.weshfood.com/so/77PaqFEs9?languageTag=fr',
-    linkLabel: 'Lire la newsletter',
+    linkLabel: 'Lire un exemple de newsletter',
   },
   {
     title: 'Yoga entre ciel et terre',

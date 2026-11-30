@@ -164,7 +164,6 @@ export default function Home() {
                 <h2>Ce qu'en disent mes clients.</h2>
                 <p className="lead-sm">Des messages reçus après un site livré, une campagne lancée ou une séance de travail. Je les ai simplement retranscrits.</p>
               </div>
-              <img className="testi-photo" src="/images/portrait-balancoire.jpg" alt="Virginie Timmermans souriante dans un fauteuil suspendu" loading="lazy" />
             </div>
             <div className="featured">
               <span className="featured-mark" aria-hidden="true">“</span>
@@ -275,7 +274,7 @@ export default function Home() {
               </div>
             </div>
             <div className="contact-photo">
-              <img src="/images/portrait-bol.jpg" alt="Virginie Timmermans souriante, tenant un bol de fruits" loading="lazy" />
+              <img src="/images/portrait-balancoire.jpg" alt="Virginie Timmermans souriante dans un fauteuil suspendu" loading="lazy" style={{ objectPosition: 'center 25%' }} />
             </div>
           </div>
           <footer className="footer">
