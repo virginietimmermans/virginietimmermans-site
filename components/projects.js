@@ -55,6 +55,17 @@ export const projects = [
     linkLabel: 'Feuilleter l’ebook Batchcooking',
   },
   {
+    title: 'Ebook offert aux coachs',
+    cat: 'Food',
+    cats: ['Food', 'Bien-être'],
+    what: 'Rédaction · Mise en page · Print & digital',
+    desc: "« Mes 10 meilleurs conseils pour briller en ligne autant que dans la vraie vie et attirer naturellement tes clients idéaux » : un guide offert aux coachs food et bien-être, rédigé et mis en page de A à Z.",
+    img: '/images/ebook-coachs.jpg',
+    pos: 'center',
+    url: 'https://drive.google.com/file/d/1J_P11SFNkYfRM1phekvR8FsUVQLhMlDd/view?usp=drive_link',
+    linkLabel: 'Feuilleter l’ebook',
+  },
+  {
     title: 'Livre',
     cat: 'Food',
     what: 'Écriture · Mise en page · Auto-édition',

@@ -58,6 +58,7 @@ p { margin: 0; }
 .btn-line:hover { color: #FFFFFF; border-color: #FFFFFF; }
 .btn-line-yellow { border: 1.5px solid var(--yellow); color: #FFFFFF; padding: 12.5px 24px; }
 .btn-line-yellow:hover { color: var(--yellow); }
+.btn-icon { display: inline-flex; align-items: center; gap: 8px; }
 .btns { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px; }
 .self-start { align-self: flex-start; margin-top: 8px; }
 
