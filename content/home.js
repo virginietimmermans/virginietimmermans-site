@@ -173,7 +173,7 @@ export const home = {
 
   en: {
     meta: {
-      title: 'Virginie Timmermans · Your right hand for communication',
+      title: 'Virginie Timmermans · Your go-to partner for communication',
       description:
         'Communication & marketing partner: content, visuals, websites and newsletters for food, hospitality, wellness and outdoor businesses. Biarritz, Brussels, Verbier.',
       ogDescription:
@@ -184,7 +184,7 @@ export const home = {
     nav: { services: 'Services', work: 'Work', background: 'Background', contact: 'Contact me' },
     hero: {
       kicker: 'Communication · Design · Digital',
-      title: 'Your right hand for communication.',
+      title: 'Your go-to partner for communication.',
       lead: 'Content, visuals, websites, newsletters: one person to move your communication forward, right by your side.',
       text: "You have ideas, projects and plans for your business, but not always the time to make them all happen? I become your day-to-day partner and turn your ideas into real, concrete action.",
       ctaWork: 'See my work',
