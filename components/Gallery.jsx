@@ -1,11 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import { categories, projects } from './projects';
+import { categories, categoriesEn, projects } from './projects';
+import { home } from '../content/home';
 
 const catsOf = (p) => p.cats || [p.cat];
 
-function Visual({ p }) {
+function Visual({ p, t, title }) {
   if (p.visual === 'mail') {
     return (
       <div className="vis vis-soft vis-mail">
@@ -13,28 +14,33 @@ function Visual({ p }) {
           <div className="mail-head">
             <span className="mail-av" aria-hidden="true">WF</span>
             <span className="mail-from">Wesh Food</span>
-            <span className="mail-tag">Newsletter</span>
+            <span className="mail-tag">{t.mail.tag}</span>
           </div>
-          <p className="mail-subject">🥛 Lait cru : le come-back le plus stylé depuis les Spice Girls</p>
-          <p className="mail-pre">Un sujet sérieux, un ton qui donne envie d'ouvrir…</p>
+          <p className="mail-subject">{t.mail.subject}</p>
+          <p className="mail-pre">{t.mail.pre}</p>
         </div>
       </div>
     );
   }
   return (
     <div className="vis">
-      <img src={p.img} alt={p.title} loading="lazy" style={{ objectPosition: p.pos || 'center' }} />
+      <img src={p.img} alt={title} loading="lazy" style={{ objectPosition: p.pos || 'center' }} />
     </div>
   );
 }
 
-export default function Gallery() {
+export default function Gallery({ lang = 'fr' }) {
+  const t = home[lang].gallery;
+  const catLabel = (c) => (lang === 'en' ? categoriesEn[c] || c : c);
+  // Textes du projet dans la langue de la page (le français sert de secours).
+  const text = (p) => (lang === 'en' ? { ...p, ...p.en } : p);
+
   const [filter, setFilter] = useState('Tout');
   const shown = projects.filter((p) => filter === 'Tout' || catsOf(p).includes(filter));
 
   return (
     <>
-      <div className="filters" role="group" aria-label="Filtrer les réalisations">
+      <div className="filters" role="group" aria-label={t.filterLabel}>
         {categories.map((c) => (
           <button
             key={c}
@@ -43,30 +49,33 @@ export default function Gallery() {
             aria-pressed={c === filter}
             onClick={() => setFilter(c)}
           >
-            {c}
+            {catLabel(c)}
           </button>
         ))}
       </div>
       <div className="cards">
-        {shown.map((p) => (
-          <article className="card" key={p.title}>
-            <Visual p={p} />
-            <div className="card-body">
-              <div className="tags">
-                <span className="tag">{catsOf(p).join(' · ')}</span>
-                {p.isNew && <span className="tag tag-new">Nouveau</span>}
+        {shown.map((p) => {
+          const x = text(p);
+          return (
+            <article className="card" key={p.title}>
+              <Visual p={p} t={t} title={x.title} />
+              <div className="card-body">
+                <div className="tags">
+                  <span className="tag">{catsOf(p).map(catLabel).join(' · ')}</span>
+                  {p.isNew && <span className="tag tag-new">{t.isNew}</span>}
+                </div>
+                <h3>{x.title}</h3>
+                <p className="card-what">{x.what}</p>
+                <p className="card-desc">{x.desc}</p>
+                {p.url && (
+                  <a className="card-link" href={p.url} target="_blank" rel="noopener noreferrer">
+                    {x.linkLabel || t.visit} →
+                  </a>
+                )}
               </div>
-              <h3>{p.title}</h3>
-              <p className="card-what">{p.what}</p>
-              <p className="card-desc">{p.desc}</p>
-              {p.url && (
-                <a className="card-link" href={p.url} target="_blank" rel="noopener noreferrer">
-                  {p.linkLabel || 'Voir le site'} →
-                </a>
-              )}
-            </div>
-          </article>
-        ))}
+            </article>
+          );
+        })}
       </div>
     </>
   );

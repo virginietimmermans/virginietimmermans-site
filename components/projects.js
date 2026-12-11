@@ -3,7 +3,18 @@
 // visual : 'image' (par défaut) ou 'mail'
 // cats : à utiliser à la place de cat quand un projet appartient à plusieurs secteurs.
 
+// en : version anglaise du projet (titre, description, etc.). Si un champ manque, le texte français est utilisé.
+
 export const categories = ['Tout', 'Food', 'Hôtellerie', 'Bien-être', 'Sport & outdoor'];
+
+// Noms des catégories en anglais.
+export const categoriesEn = {
+  Tout: 'All',
+  Food: 'Food',
+  Hôtellerie: 'Hospitality',
+  'Bien-être': 'Wellness',
+  'Sport & outdoor': 'Sport & outdoor',
+};
 
 export const projects = [
   {
@@ -14,6 +25,10 @@ export const projects = [
     img: '/images/green-glisse.jpg',
     pos: 'center 55%',
     url: 'https://www.greenglisse.com/',
+    en: {
+      what: "Custom-built website · Meta ads",
+      desc: "A new website for a surf school in Biarritz, built from scratch, plus an Instagram campaign to boost visibility before the season.",
+    },
   },
   {
     title: "La Ferme d'Hacquedeau",
@@ -23,6 +38,10 @@ export const projects = [
     img: '/images/ferme-hacquedeau.jpg',
     pos: 'center 55%',
     url: 'https://www.lafermedhacquedeau.be/',
+    en: {
+      what: "Website · Booking",
+      desc: "A website for quirky stays in the heart of an orchard: a cabin, a dovecote and a manor house, each with its own page and booking button.",
+    },
   },
   {
     title: 'Restaurant éphémère Wesh Food',
@@ -32,6 +51,12 @@ export const projects = [
     img: '/images/restaurant-ephemere.jpg',
     url: 'https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTA4OTA0NDY0MjI5OTQ0?story_media_id=1808002687980209284',
     linkLabel: 'Voir les stories',
+    en: {
+      title: "Wesh Food pop-up restaurant",
+      what: "Recipes · Menus · Kitchen recipe sheets · Photos",
+      desc: "Six months of a pop-up restaurant in Brussels: recipe creation, menu layout, technical sheets for the kitchen and food photography.",
+      linkLabel: "See the stories",
+    },
   },
   {
     title: 'Retraites food, yoga & surf',
@@ -43,6 +68,12 @@ export const projects = [
     pos: 'center 40%',
     url: 'https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTgyMjYzODMwNzE4MjEw?story_media_id=2717132385735974050',
     linkLabel: 'Voir les stories',
+    en: {
+      title: "Food, yoga & surf retreats",
+      what: "Organisation · Programme · Communication",
+      desc: "Retreats in Fuerteventura and Biarritz: programme design, communication, hosting and running the workshops. Over 80 guests welcomed.",
+      linkLabel: "See the stories",
+    },
   },
   {
     title: 'Collection d’ebooks Wesh Food',
@@ -53,6 +84,12 @@ export const projects = [
     pos: 'center 45%',
     url: 'https://drive.google.com/file/d/1s1I46u6oVVkAeI9UChbkb_NEdvfhulfQ/view?usp=drive_link',
     linkLabel: 'Feuilleter l’ebook Batchcooking',
+    en: {
+      title: "Wesh Food ebook collection",
+      what: "Layout · Print & digital",
+      desc: "Illustrated guides: food photography, recipe cards, meal plans, kitchen tips and more, all in one consistent identity.",
+      linkLabel: "Browse the Batch cooking ebook (in French)",
+    },
   },
   {
     title: 'Ebook offert aux coachs',
@@ -64,6 +101,12 @@ export const projects = [
     pos: 'center',
     url: 'https://drive.google.com/file/d/1J_P11SFNkYfRM1phekvR8FsUVQLhMlDd/view?usp=drive_link',
     linkLabel: 'Feuilleter l’ebook',
+    en: {
+      title: "Free ebook for coaches",
+      what: "Copywriting · Layout · Print & digital",
+      desc: "“My 10 best tips to shine online as much as in real life and naturally attract your ideal clients”: a free guide for food and wellness coaches, written and designed from A to Z.",
+      linkLabel: "Browse the ebook (in French)",
+    },
   },
   {
     title: 'Livre',
@@ -73,6 +116,12 @@ export const projects = [
     img: '/images/livre.jpg',
     url: 'https://www.weshfood.com/livre-virginie',
     linkLabel: 'Découvrir le livre',
+    en: {
+      title: "Book",
+      what: "Writing · Layout · Self-publishing",
+      desc: "Written, designed and self-published from A to Z, all the way to printing and sales. Over 1,000 copies sold.",
+      linkLabel: "Discover the book (in French)",
+    },
   },
   {
     title: 'Les Papotes de Val',
@@ -83,6 +132,10 @@ export const projects = [
     pos: 'center 30%',
     url: 'https://weshfood.wixsite.com/les-papotes-de-val',
     isNew: true,
+    en: {
+      what: "Website · Visual identity",
+      desc: "A soft, warm website for a listening-based support practice, carried by beautiful photos and simple navigation.",
+    },
   },
   {
     title: 'First Smile Clinic',
@@ -92,6 +145,10 @@ export const projects = [
     img: '/images/first-smile-clinic.jpg',
     pos: 'center 60%',
     url: 'https://www.firstsmileclinic.be/',
+    en: {
+      what: "Logo · Signage · Website",
+      desc: "Logo design, rolled out on the clinic's shopfront sign, then the website: team and specialities, plus online booking for each practitioner.",
+    },
   },
   {
     title: 'Identité visuelle',
@@ -100,6 +157,11 @@ export const projects = [
     desc: "Clarifier qui l'on veut toucher et comment, puis créer une identité à l'image de la marque : logo, palette de couleurs, typographies et règles d'usage, expliquées pas à pas.",
     img: '/images/identite-visuelle.jpg',
     pos: 'center 40%',
+    en: {
+      title: "Visual identity",
+      what: "Positioning · Logo · Palette · Brand guidelines",
+      desc: "Clarifying who the brand wants to reach and how, then creating an identity that truly reflects it: logo, colour palette, typography and usage rules, explained step by step.",
+    },
   },
   {
     title: 'Création de contenu',
@@ -110,6 +172,12 @@ export const projects = [
     pos: 'center 30%',
     url: 'https://www.instagram.com/reels/CeMUIF-gD6J/',
     linkLabel: 'Voir un exemple de vidéo',
+    en: {
+      title: "Content creation",
+      what: "Photo · Video · Recipes",
+      desc: "Photo and video content for brands such as Kenwood, De'Longhi, Colruyt and Bio-Planet, published on my social media.",
+      linkLabel: "See a sample video",
+    },
   },
   {
     title: 'Expédition en Laponie',
@@ -120,6 +188,12 @@ export const projects = [
     pos: 'center',
     url: 'https://www.instagram.com/reel/DI1gKQKtYEj/',
     linkLabel: 'Voir le Reel',
+    en: {
+      title: "Expedition to Lapland",
+      what: "Video editing · Reel · Social media",
+      desc: "Cross-country skiing and dog sledding: an adventure in Lapland told in a punchy Reel that makes you want to live the experience.",
+      linkLabel: "Watch the Reel",
+    },
   },
   {
     title: "Aventure d'été à la montagne",
@@ -130,6 +204,12 @@ export const projects = [
     pos: 'center',
     url: 'https://www.instagram.com/reel/C99q3WDtEm3/',
     linkLabel: 'Voir le Reel',
+    en: {
+      title: "Summer adventure in the mountains",
+      what: "Video editing · Reel · Social media",
+      desc: "Hiking and wide open spaces: a Reel showcasing an outdoor adventure and capturing the energy of summer in the mountains.",
+      linkLabel: "Watch the Reel",
+    },
   },
   {
     title: "La vie au bord de l'océan",
@@ -140,6 +220,12 @@ export const projects = [
     pos: 'center',
     url: 'https://www.instagram.com/reel/C84-JCFt2sM/',
     linkLabel: 'Voir le Reel',
+    en: {
+      title: "Life by the ocean",
+      what: "Video editing · Reel · Social media",
+      desc: "Biarritz, surfing and the easy-going seaside life, captured in a Reel that makes you want to pack your bags.",
+      linkLabel: "Watch the Reel",
+    },
   },
   {
     title: 'Instagram Wesh Food',
@@ -150,6 +236,11 @@ export const projects = [
     pos: 'center 50%',
     url: 'https://www.instagram.com/weshfood/',
     linkLabel: 'Voir le compte Instagram',
+    en: {
+      what: "Social media · Carousels · Reels",
+      desc: "Editorial line, posts, carousels, Reels and stories for a community of over 10,000 followers, with a recognisable tone and a consistent visual identity.",
+      linkLabel: "See the Instagram account",
+    },
   },
   {
     title: 'Tunnel de vente',
@@ -160,6 +251,12 @@ export const projects = [
     pos: 'center 45%',
     url: 'https://www.weshfood.com/webinaire-gratuit-coach-food',
     linkLabel: "Voir l'entrée du tunnel",
+    en: {
+      title: "Sales funnel",
+      what: "Automated booking journey · Landing page · Automated emails",
+      desc: "A 5-step sales funnel, from landing page to appointment confirmation, with automated emails at every step.",
+      linkLabel: "See the funnel entry page (in French)",
+    },
   },
   {
     title: 'Plateforme en ligne Wesh Food',
@@ -168,6 +265,11 @@ export const projects = [
     desc: "Une plateforme de programmes en ligne : espace membre, parcours guidés, modules vidéo, exercices et fiches pour accompagner les participants en autonomie.",
     img: '/images/plateforme-module3.jpg',
     pos: 'center 30%',
+    en: {
+      title: "Wesh Food online platform",
+      what: "Member area · Programmes · Video modules",
+      desc: "An online programme platform: member area, guided journeys, video modules, exercises and worksheets to support participants at their own pace.",
+    },
   },
   {
     title: 'Newsletter Wesh Food',
@@ -177,6 +279,11 @@ export const projects = [
     visual: 'mail',
     url: 'https://www.weshfood.com/so/77PaqFEs9?languageTag=fr',
     linkLabel: 'Lire un exemple de newsletter',
+    en: {
+      what: "Copywriting · Email",
+      desc: "In-depth topics handled with humour and a light touch, so a community of over 10,000 contacts wants to open every email.",
+      linkLabel: "Read a sample newsletter (in French)",
+    },
   },
   {
     title: 'Yoga entre ciel et terre',
@@ -186,5 +293,9 @@ export const projects = [
     img: '/images/yoga-entre-ciel-et-terre.jpg',
     pos: 'center 92%',
     url: 'https://www.yoga-entre-ciel-et-terre.be/',
+    en: {
+      what: "Website",
+      desc: "Website for a yoga teacher: classes, teacher training, workshops and newsletter sign-up.",
+    },
   },
 ];
