@@ -137,6 +137,7 @@ export const home = {
         },
       ],
       cv: 'Télécharger mon CV (PDF)',
+      cvFile: '/cv-virginie-timmermans.pdf',
       sideAlt: 'Virginie Timmermans au travail, prenant des notes à côté de son ordinateur',
       facts: [
         ['Formation', 'Master en communication commerciale et publicité, IHECS Bruxelles · Formation culinaire intensive, PlantLab (Los Angeles) · Formation en Profilage Alimentaire©'],
@@ -304,10 +305,11 @@ export const home = {
           extra: [],
         },
       ],
-      cv: 'Download my CV (PDF, in French)',
+      cv: 'Download my CV (PDF)',
+      cvFile: '/cv-virginie-timmermans-en.pdf',
       sideAlt: 'Virginie Timmermans at work, taking notes next to her laptop',
       facts: [
-        ['Education', "Master's in commercial communication and advertising, IHECS Brussels · Intensive culinary training, PlantLab (Los Angeles) · Food Profiling© training"],
+        ['Education', "Master's in commercial communication and advertising, IHECS Brussels · Intensive culinary training, PlantLab (Los Angeles) · Certified training in Dietary Profiling®"],
         ['Tools', 'Illustrator, InDesign, Photoshop, Lightroom, Canva · Final Cut Pro, CapCut · Wix, Squarespace, custom-built websites · ClickFunnels, ActiveCampaign, Mailchimp · Meta Ads · AI: Claude (Cowork, Claude Code)'],
         ['Languages', 'French (native) · English (advanced) · Dutch and Spanish (intermediate)'],
         ['Outside work', 'Skiing, surfing, running, hiking and wild camping. I love the mountains and the ocean as much as a great meal.'],

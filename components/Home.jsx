@@ -165,7 +165,7 @@ export default function Home({ lang = 'fr' }) {
               ))}
             </ol>
             </TimelineTrail>
-            <a href="/cv-virginie-timmermans.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline self-start" hrefLang="fr">{t.background.cv}</a>
+            <a href={t.background.cvFile} target="_blank" rel="noopener noreferrer" className="btn btn-outline self-start" hrefLang={lang}>{t.background.cv}</a>
           </div>
           <div className="side">
             <img className="side-photo" src="/images/au-travail.jpg" alt={t.background.sideAlt} loading="lazy" />

@@ -13,7 +13,7 @@ Site portfolio de Virginie Timmermans (Next.js), hébergé sur Vercel.
 - Mise en page de la page d'accueil : `components/Home.jsx`
 - Couleurs : en haut de `app/globals.css` (variables `--blue`, `--yellow`, etc.)
 - Photos : dossier `public/images`
-- CV : `public/cv-virginie-timmermans.pdf` (remplacer le fichier en gardant le même nom)
+- CV : `public/cv-virginie-timmermans.pdf` (français) et `public/cv-virginie-timmermans-en.pdf` (anglais) ; remplacer le fichier en gardant le même nom
 
 ## Lancer en local
 npm install
