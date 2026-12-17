@@ -40,7 +40,7 @@ export default function Home({ lang = 'fr' }) {
           </div>
           <div className="hero-photo">
             <div className="hero-bg" aria-hidden="true" />
-            <img src="/images/portrait-casquette.jpg" alt={t.hero.alt} />
+            <img src="/images/portrait-balancoire.jpg" alt={t.contact.alt} style={{ objectPosition: 'center 25%' }} />
           </div>
         </section>
 
@@ -212,7 +212,7 @@ export default function Home({ lang = 'fr' }) {
               </div>
             </div>
             <div className="contact-photo">
-              <img src="/images/portrait-balancoire.jpg" alt={t.contact.alt} loading="lazy" style={{ objectPosition: 'center 25%' }} />
+              <img src="/images/portrait-casquette.jpg" alt={t.hero.alt} loading="lazy" />
             </div>
           </div>
           <footer className="footer">
